@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">doyle25</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Unpublished</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Born digital</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface ulx="0" uly="0" lrx="5309" lry="7115" xml:id="facs_1">
+         <graphic url="025_11r.jpeg" width="5309px" height="7115px"/>
+         <graphic url="https://files.transkribus.eu/Get?fileType=view&amp;id=DPOWDSDZTLVREYMAORZQBBOU" width="5309px" height="7115px"/>
+         <zone points="4503,315 4928,315 4928,627 4503,627" rendition="TextRegion" xml:id="facs_1_r" subtype="page-number">
+            <zone points="4578,280 4816,280 4816,664 4578,664" rendition="Line" xml:id="facs_1_l_2"/>
+         </zone>
+         <zone points="78,876 5049,876 5049,6694 78,6694" rendition="TextRegion" xml:id="facs_1_tr_1">
+            <zone points="67,957 3542,957 3542,1359 67,1359" rendition="Line" xml:id="facs_1_l"/>
+            <zone points="3127,914 3518,914 3518,1134 3127,1134" rendition="Line" xml:id="facs_1_tr_1_tl_1"/>
+            <zone points="3548,969 4639,969 4639,1274 3548,1274" rendition="Line" xml:id="facs_1_l_1"/>
+            <zone points="67,1292 4639,1292 4639,1603 67,1603" rendition="Line" xml:id="facs_1_tr_1_tl_3"/>
+            <zone points="104,1542 4987,1542 4987,1957 104,1957" rendition="Line" xml:id="facs_1_tr_1_tl_4"/>
+            <zone points="79,1859 4883,1859 4883,2268 79,2268" rendition="Line" xml:id="facs_1_tr_1_tl_5"/>
+            <zone points="104,2140 4889,2140 4889,2603 104,2603" rendition="Line" xml:id="facs_1_tr_1_tl_6"/>
+            <zone points="91,2487 4950,2487 4950,2853 91,2853" rendition="Line" xml:id="facs_1_tr_1_tl_7"/>
+            <zone points="104,2774 4773,2774 4773,3158 104,3158" rendition="Line" xml:id="facs_1_tr_1_tl_8"/>
+            <zone points="122,3091 4798,3091 4798,3450 122,3450" rendition="Line" xml:id="facs_1_tr_1_tl_9"/>
+            <zone points="134,3390 4639,3390 4639,3713 134,3713" rendition="Line" xml:id="facs_1_tr_1_tl_10"/>
+            <zone points="116,3664 4926,3664 4926,4078 116,4078" rendition="Line" xml:id="facs_1_tr_1_tl_11"/>
+            <zone points="134,3987 5036,3987 5036,4341 134,4341" rendition="Line" xml:id="facs_1_tr_1_tl_12"/>
+            <zone points="152,4255 4883,4255 4883,4676 152,4676" rendition="Line" xml:id="facs_1_tr_1_tl_13"/>
+            <zone points="146,4572 4987,4572 4987,4944 146,4944" rendition="Line" xml:id="facs_1_tr_1_tl_14"/>
+            <zone points="134,4865 4871,4865 4871,5231 134,5231" rendition="Line" xml:id="facs_1_tr_1_tl_15"/>
+            <zone points="159,5133 4706,5133 4706,5499 159,5499" rendition="Line" xml:id="facs_1_tr_1_tl_16"/>
+            <zone points="152,5468 4627,5468 4627,5828 152,5828" rendition="Line" xml:id="facs_1_tr_1_tl_17"/>
+            <zone points="219,5767 5017,5767 5017,6151 219,6151" rendition="Line" xml:id="facs_1_tr_1_tl_18"/>
+            <zone points="250,6041 4968,6041 4968,6413 250,6413" rendition="Line" xml:id="facs_1_tr_1_tl_19"/>
+            <zone points="219,6364 1049,6364 1049,6724 219,6724" rendition="Line" xml:id="facs_1_tr_1_tl_20"/>
+         </zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div><pb facs="#facs_1" n="1" xml:id="img_0001"/><fw type="page-number" facs="#facs_1_r" place="top">
+               <lb facs="#facs_1_l_2" n="N001"/>9</fw>
+            <ab facs="#facs_1_tr_1" type="">
+               <lb facs="#facs_1_l" n="N001"/>the charge of the murder of <rs type="person" key="Oldacre, Jonas" continued="true">Mr Jonas </rs>
+               <lb facs="#facs_1_tr_1_tl_1" n="N002"/><rs type="person" key="Oldacre, Jonas" continued="true">Oldacre</rs>
+               <lb facs="#facs_1_l_1" n="N003"/>. It is atleast
+               <lb facs="#facs_1_tr_1_tl_3" n="N004"/>certain that a warrant has been issued. There have been
+               <lb facs="#facs_1_tr_1_tl_4" n="N005"/>further and sinister developments in the investigation
+               <lb facs="#facs_1_tr_1_tl_5" n="N006"/>at <rs type="place">Norwood</rs>. Besides the signs of a struggle in the room
+               <lb facs="#facs_1_tr_1_tl_6" n="N007"/>of the unfortunate builder it is now known that the French
+               <lb facs="#facs_1_tr_1_tl_7" n="N008"/>windows of his bedroom (which were on the ground floor)
+               <lb facs="#facs_1_tr_1_tl_8" n="N009"/>were found to be open, that there were marks as if
+               <lb facs="#facs_1_tr_1_tl_9" n="N010"/>some bulky object had been dragged across to the wood
+               <lb facs="#facs_1_tr_1_tl_10" n="N011"/>pile, and finally it is asserted that charred
+               <lb facs="#facs_1_tr_1_tl_11" n="N012"/>remains have been found among the charcoal ashes of
+               <lb facs="#facs_1_tr_1_tl_12" n="N013"/>the fire. The police theory is that a most sensational crime
+               <lb facs="#facs_1_tr_1_tl_13" n="N014"/>has been committed, that the victim was clubbed to death
+               <lb facs="#facs_1_tr_1_tl_14" n="N015"/>in his own bedroom, his papers rifled, and his dead body
+               <lb facs="#facs_1_tr_1_tl_15" n="N016"/>dragged across to the wood stack which was then ignited
+               <lb facs="#facs_1_tr_1_tl_16" n="N017"/>so as to hide all traces of the crime. The conduct of the
+               <lb facs="#facs_1_tr_1_tl_17" n="N018"/>criminal investigation has been left in the experienced
+               <lb facs="#facs_1_tr_1_tl_18" n="N019"/>hands of  <rs type="person" wikiData="Q1067723">Inspector Lestrade</rs> of <rs type="org">Scotland Yard</rs> who is
+               <lb facs="#facs_1_tr_1_tl_19" n="N020"/>following up the clues with his accustomed energy and
+               <lb facs="#facs_1_tr_1_tl_20" n="N021"/>sagacity.
+            </ab></div>
+      </body>
+   </text>
+</TEI>
